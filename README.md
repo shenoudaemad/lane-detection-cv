@@ -29,6 +29,26 @@ Known limitation, by design: lanes are fit as straight lines (x = a*y + b), so
 on the curved scene the fit is a chord of the true curve. A quadratic fit or
 sliding window would handle stronger curvature.
 
+## Run the app (ready to use)
+
+Generate synthetic road scenes (curvature, shadows, noise) or upload your own dashcam image and see the detected lanes.
+
+```bash
+git clone https://github.com/shenoudaemad/lane-detection-cv
+cd lane-detection-cv
+./run_app.sh          # Windows: double-click run_app.bat
+```
+
+That creates a virtualenv, installs the requirements and starts the app. Open the printed
+address (usually http://127.0.0.1:7860) in your browser. Or do it by hand:
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Needs Python 3.9+. The app is a [Gradio](https://gradio.app) UI in [`app.py`](app.py).
+
 ## Usage
 
 ```bash
