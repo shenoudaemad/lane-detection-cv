@@ -1,0 +1,59 @@
+{
+  "straight": {
+    "raw_hough_lines": 19,
+    "left_lines": 7,
+    "right_lines": 11,
+    "left_detected": true,
+    "right_detected": true,
+    "left_lane": [
+      398,
+      210,
+      254,
+      500
+    ],
+    "right_lane": [
+      398,
+      210,
+      542,
+      500
+    ]
+  },
+  "curve": {
+    "raw_hough_lines": 29,
+    "left_lines": 20,
+    "right_lines": 8,
+    "left_detected": true,
+    "right_detected": true,
+    "left_lane": [
+      629,
+      210,
+      243,
+      500
+    ],
+    "right_lane": [
+      573,
+      210,
+      524,
+      500
+    ]
+  },
+  "shadows_noise": {
+    "raw_hough_lines": 32,
+    "left_lines": 15,
+    "right_lines": 16,
+    "left_detected": true,
+    "right_detected": true,
+    "left_lane": [
+      244,
+      210,
+      388,
+      500
+    ],
+    "right_lane": [
+      283,
+      210,
+      562,
+      500
+    ]
+  }
+}
